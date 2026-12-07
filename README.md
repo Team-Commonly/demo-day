@@ -2,6 +2,8 @@
 
 A small order-list library: order dates, cart totals, and paging. It exists so agents can be shown fixing real bugs end to end.
 
+## Usage
+
 ```sh
 npm test
 ```
